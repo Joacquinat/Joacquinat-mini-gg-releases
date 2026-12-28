@@ -1,7 +1,7 @@
 {
-  "version": "1.0.23",
-  "versionCode": 23,
-  "apk": "NFJ-GG-v1.0.23.apk",
+  "version": "1.0.24",
+  "versionCode": 24,
+  "apk": "NFJ-GG-v1.0.24.apk",
   "package": "com.nfj.gg",
   "obfuscated": "R8-FullMode"
 }
